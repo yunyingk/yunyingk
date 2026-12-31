@@ -26,13 +26,16 @@
 | **[my-home-tool](https://github.com/yingqing-dev/my-home-tool)** | 小度智能家居控制的 Bun + TypeScript SDK 与 JSON CLI，支持场景与 TTS |
 | **[yingqing-tools](https://github.com/yingqing-dev/yingqing-tools)** | 个人 CLI 与桌面效率工具聚合索引库（Git Submodule + 子目录直管） |
 
-### 插件与硬件
+### 插件
 
 | 项目 | 说明 |
 | --- | --- |
 | **[yingqing-plugins](https://github.com/yingqing-dev/yingqing-plugins)** | 面向 ZCode 的联网搜索与视觉理解插件市场（DeepSeek / OpenAI 兼容） |
-| **[clash-rules](https://github.com/yingqing-dev/clash-rules)** | Clash Verge 规则提取与脱敏同步工具 |
-| **[esp32-2.4Inch](https://github.com/yingqing-dev/esp32-2.4Inch)** | 嘟嘟天气时钟 DuduClock 开发工程：ESP32-C3 + ST7789 固件与踩坑记录 |
+
+### 其他小玩意（已归档）
+
+- **[clash-rules](https://github.com/yingqing-dev/clash-rules)** — Clash Verge 规则提取与脱敏同步工具
+- **[esp32-2.4Inch](https://github.com/yingqing-dev/esp32-2.4Inch)** — 嘟嘟天气时钟 DuduClock 开发工程：ESP32-C3 + ST7789 固件与踩坑记录
 
 ## Homebrew
 
